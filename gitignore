@@ -1,0 +1,13 @@
+# Secrets - never commit your API key
+.env
+
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Files the agent creates
+prompt_output.txt
